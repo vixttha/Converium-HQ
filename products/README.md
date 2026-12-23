@@ -1,10 +1,10 @@
 # Product registry
 
-Six independent products. Observed November 24, 2026; verify live refs before work. No product depends on Converium HQ or any other ecosystem tool. Product versions and releases belong to their repositories.
+Six historical product profiles; five remain outside the VIB retirement decision. VIB is permanently retired effective December 23, 2026 and is not an available capability. Historical observations date from November 24, 2026; verify live refs before work. No product depends on Converium HQ or any other ecosystem tool. Product versions and releases belong to their repositories.
 
 | Product | Responsibility | Observed version | Source repository |
 | --- | --- | --- | --- |
-| [Version-Issues-Hub](vib.md) | Issue-version assignments, staged handoffs, acceptance and integration evidence. | v0.0.0.19 development checkpoint; v0.0.1 not released | [GitHub](https://github.com/vixttha/Version-Issues-Hub) |
+| [Version-Issues-Hub (RETIRED)](vib.md) | Historical evidence only — do not use or adopt | Retired 2026-12-23 | [GitHub](https://github.com/vixttha/Version-Issues-Hub) |
 | [Provenistem](provenistem.md) | Project-local ideas, features, structured records, planning and evidence references. | v0.0.2 portable starter | [GitHub](https://github.com/vixttha/Provenistem) |
 | [Lydite Test Vault](lydite.md) | Mechanical test catalog, execution, regression coverage and revision-bound receipts. | Published v0.0.4; later repairs under review | [GitHub](https://github.com/vixttha/Lydite-Test-Vault-Template) |
 | [Veraphify](veraphify.md) | Version-specific archives, integrity verification and exact evidence lookup. | v0.0.9 integrated preview | [GitHub](https://github.com/vixttha/Veraphify) |

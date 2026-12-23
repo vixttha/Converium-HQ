@@ -1,4 +1,6 @@
-# Version-Issues-Hub
+# Version-Issues-Hub — PERMANENTLY RETIRED
+
+> **Do not use or adopt VIB.** Owner retirement effective 2026-12-23. [Central declaration](https://github.com/vixttha/Version-Issues-Hub/blob/02e6afb1e44758219aa9ecec3f9b748e7dff1689/README.md). All pins below are historical evidence only; no resumption, installation, discovery, checkpoint, or release authority.
 
 Issue-version assignments, staged handoffs, acceptance and integration evidence.
 
@@ -18,4 +20,4 @@ Issue-version assignments, staged handoffs, acceptance and integration evidence.
 [Draft PR #2](https://github.com/vixttha/Version-Issues-Hub/pull/2) · [Owner architecture lock #9](https://github.com/vixttha/Version-Issues-Hub/issues/9)
 
 ## Authority
-The product repository owns issues, releases, implementation and installation instructions. HQ records are dated read-only observations, not approval or installation instructions. No automatic dependency, central release or combined codebase. Check [historical evidence](../evidence/README.md) and [constitution](../CONSTITUTION.md). Recheck the live source before resuming.
+The product repository owns issues, releases, implementation and installation instructions. HQ records are dated read-only observations, not approval or installation instructions. No automatic dependency, central release or combined codebase. Check [historical evidence](../evidence/README.md) and [constitution](../CONSTITUTION.md). Never resume VIB; continued work on other products is independent.
